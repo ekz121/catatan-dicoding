@@ -1,5 +1,7 @@
 # 📝 Aplikasi Catatan Pribadi
 
+<img width="644" height="905" alt="image" src="https://github.com/user-attachments/assets/bceef62f-8b7f-4381-9038-f4475c175500" />
+
 Aplikasi web React untuk mengelola catatan pribadi dengan fitur lengkap dan antarmuka yang modern.
 
 ## ✨ Fitur
